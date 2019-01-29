@@ -1,4 +1,5 @@
 Instruction
+
 EN:
 1. Go: https://vk.com/fave?section=likes_posts 
 2. Press Ctrl+Shift + I should open the browser console. 

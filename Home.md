@@ -4,6 +4,7 @@ EN:
 2. Press Ctrl+Shift + I should open the browser console. 
 3. Open the file, press Ctrl+A - > Ctrl+C ("select all" - > "copy"), in the open window of the console, press Ctrl+V to insert the script. Press Enter. 
 4. Wait until the end of the download (if too many pages in the bookmarks, it may take some time). If everything is successful, close the console, not to the distraction, and begin to review results.
+
 RU:
 1. Переходим: https://vk.com/fave?section=likes_posts
 2. Нажимаем Ctrl+Shift+I. Должна открыться браузерная консоль.
